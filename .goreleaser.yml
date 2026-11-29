@@ -80,7 +80,7 @@ signs:
       - "--batch"
       - "--pinentry-mode=loopback"
       - "--passphrase={{ .Env.GPG_PASSPHRASE }}"
-      - "--local-user=C6FC42F0DE84A345FAADB742F44418110791EF37"
+      - "--local-user=9C518D035AA4B570B6F96166B543265353D241C7"
       - "--output=${signature}"
       - "--detach-sign"
       - "--armor"
